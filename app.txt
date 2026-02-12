@@ -1,1 +1,2 @@
 Hi I am creating this in branch1
+Adding 2nd line directly in github and commiting
