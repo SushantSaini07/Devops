@@ -1,3 +1,4 @@
 Hi I am creating this in branch1
 addinf 2nd line locally and trying commit
 Adding 2nd line directly in github and commiting
+Addinfg 3rd line via github commiting and doing changes locally also and trying pulling then
