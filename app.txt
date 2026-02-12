@@ -1,2 +1,3 @@
 Hi I am creating this in branch1
 addinf 2nd line locally and trying commit
+Adding 2nd line directly in github and commiting
