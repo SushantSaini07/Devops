@@ -4,3 +4,4 @@ Adding 2nd line directly in github and commiting
 version=3
 version=6
 adding something to this file to perform rebase
+testing rules
